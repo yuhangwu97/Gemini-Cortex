@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Cortex",
+  "description": "A comprehensive multi-modal AI assistant featuring Chat, Vision analysis, and Real-time Voice interaction powered by Google Gemini 2.5 and 3.0 models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

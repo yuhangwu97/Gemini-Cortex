@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+langgraph
+langchain-google-genai
+langchain-core
+pydantic
